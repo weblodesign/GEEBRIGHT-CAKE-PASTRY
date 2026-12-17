@@ -7,297 +7,265 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link
-    href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+    href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,700;1,9..40,400&family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,700;1,9..144,500&display=swap"
     rel="stylesheet"
   />
   <link rel="stylesheet" href="styles.css" />
 </head>
 <body>
-  <!-- CAPABILITY SHOWCASE RIBBON -->
-  <div class="showcase-bar">
-    <div class="container showcase-bar-inner">
-      <span class="showcase-pill">Capabilities Preview</span>
+  <!-- CAPABILITY NOTICE -->
+  <div class="capability-strip">
+    <div class="wrapper capability-strip-inner">
+      <span class="tag-badge">Capabilities Preview</span>
       <p>
-        Custom web &amp; visual concept crafted for <strong>GEEBRIGHT Cake &amp; Pastry (@bakerinondo)</strong>
-        by <strong>Weblo Studio</strong> — built to demonstrate bespoke layout, branding, and ordering flow.
+        Created for <strong>GEEBRIGHT Cake &amp; Pastry (@bakerinondo)</strong> by
+        <strong>Weblo Studio</strong> — demonstrating bespoke web design, layout structure, and
+        custom order presentation.
       </p>
     </div>
   </div>
 
-  <!-- HEADER -->
-  <header class="site-header">
-    <div class="container header-inner">
-      <a href="#" class="brand-mark">
-        <span class="brand-top">GEEBRIGHT</span>
-        <span class="brand-sub">Cake &amp; Pastry</span>
-      </a>
+  <!-- TOP BAR -->
+  <header class="topbar">
+    <div class="wrapper topbar-inner">
+      <a href="#" class="wordmark">GEEBRIGHT <span>CAKE &amp; PASTRY</span></a>
 
-      <nav class="main-nav" id="mainNav">
-        <a href="#creations">Creations</a>
-        <a href="#offerings">Offerings</a>
-        <a href="#process">How to Order</a>
-        <a href="#order-form" class="nav-cta">Start an Order</a>
+      <nav class="nav-menu" id="navMenu">
+        <a href="#menu-highlights">Menu</a>
+        <a href="#visual-archive">Gallery</a>
+        <a href="#order-steps">Ordering</a>
+        <a href="#inquiry" class="nav-pill">Book an Order</a>
       </nav>
 
-      <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation">
+      <button class="burger-btn" id="burgerBtn" aria-label="Toggle menu">
+        <span></span>
         <span></span>
         <span></span>
       </button>
     </div>
   </header>
 
-  <!-- ASYMMETRIC SPLIT HERO -->
-  <section class="hero-split">
-    <div class="container hero-grid">
-      <div class="hero-copy">
-        <p class="eyebrow">Bespoke Cakes &amp; Small-Batch Pastry</p>
-        <h1>Sculpted sweetness for <span>meaningful</span> moments.</h1>
-        <p class="hero-lead">
-          Designed as a visual capability preview for <strong>@bakerinondo</strong>, highlighting
-          custom celebration cakes, delicate pastry boxes, and tailored event treats.
-        </p>
-        <div class="hero-actions">
-          <a href="#order-form" class="btn-solid">Request a Custom Bake</a>
-          <a href="#creations" class="btn-ghost">Browse Creations</a>
-        </div>
-
-        <div class="hero-metrics">
-          <div>
-            <strong>100%</strong>
-            <span>Made to Order</span>
-          </div>
-          <div>
-            <strong>Custom</strong>
-            <span>Themes &amp; Palettes</span>
-          </div>
-          <div>
-            <strong>Weblo</strong>
-            <span>Design Concept</span>
-          </div>
-        </div>
+  <!-- CENTERED EDITORIAL HERO WITH FRAMED IMAGE BELOW -->
+  <section class="hero-centered">
+    <div class="wrapper hero-center-box">
+      <p class="kicker">@bakerinondo • Custom Cakes &amp; Pastry</p>
+      <h1>Small-batch bakes crafted to make moments <em>linger</em>.</h1>
+      <p class="hero-subtext">
+        A layout and visual concept by <strong>Weblo Studio</strong> showing how custom cakes,
+        bento boxes, and pastry assortments can be showcased cleanly online.
+      </p>
+      <div class="hero-cta-group">
+        <a href="#inquiry" class="btn-amber">Request a Custom Bake</a>
+        <a href="#menu-highlights" class="btn-outline-cocoa">Explore Menu</a>
       </div>
+    </div>
 
-      <div class="hero-media-frame">
-        <img src="slike/slika1.jpg" alt="Custom decorated celebration cake" />
-        <div class="floating-note">
-          <span>@bakerinondo</span>
-          <p>Visual &amp; web presentation concept by Weblo Studio</p>
-        </div>
+    <div class="wrapper hero-wide-media">
+      <img src="slike/slika1.jpg" alt="Signature celebration cake" />
+      <div class="media-caption-bar">
+        <span>Capability Showcase by Weblo Studio</span>
+        <span>@bakerinondo</span>
       </div>
     </div>
   </section>
 
-  <!-- FEATURED CREATIONS & REEL PREVIEW -->
-  <section id="creations" class="creations-section">
-    <div class="container">
-      <div class="section-top">
-        <div>
-          <p class="eyebrow">Signature Showcase</p>
-          <h2>Visuals that sell the craft before the first slice</h2>
-        </div>
-        <p class="section-side-copy">
-          Drop your photos and Reels into <code>assets/</code> to see your own cakes and pastry boxes
-          presented in an editorial grid.
-        </p>
+  <!-- 2-COLUMN FEATURED MENU CARDS -->
+  <section id="menu-highlights" class="section-block">
+    <div class="wrapper">
+      <div class="section-head-left">
+        <p class="kicker">Curated Offerings</p>
+        <h2>Signature styles built around your occasion</h2>
       </div>
 
-      <div class="bento-gallery">
-        <figure class="bento-card tall">
-          <img src="slike/slika2.jpg" alt="Signature cake creation 1" />
-          <figcaption>Celebration Cakes</figcaption>
-        </figure>
-
-        <figure class="bento-card">
-          <img src="slike/slika3.jpg" alt="Pastry assortment 2" />
-          <figcaption>Gift &amp; Pastry Boxes</figcaption>
-        </figure>
-
-        <figure class="bento-card reel-card">
-          <video muted loop playsinline controls poster="slike/slika4.jpg">
-            <source src="assets/reel-preview.mp4" type="video/mp4" />
-          </video>
-          <figcaption>Decorating Reel Slot</figcaption>
-        </figure>
-
-        <figure class="bento-card">
-          <img src="slike/slika5.jpg" alt="Custom dessert detail 3" />
-          <figcaption>Bento &amp; Mini Treats</figcaption>
-        </figure>
-
-        <figure class="bento-card">
-          <img src="slike/slika6.jpg" alt="Event sweet box 4" />
-          <figcaption>Event Assortments</figcaption>
-        </figure>
-      </div>
-    </div>
-  </section>
-
-  <!-- OFFERINGS (HORIZONTAL / EDITORIAL STRIPS) -->
-  <section id="offerings" class="offerings-section">
-    <div class="container">
-      <div class="section-heading-center">
-        <p class="eyebrow">What We Can Feature</p>
-        <h2>Structured offerings tailored for pastry &amp; cake inquiries</h2>
-      </div>
-
-      <div class="offering-list">
-        <article class="offering-row">
-          <div class="offering-index">01</div>
-          <div class="offering-main">
-            <h3>Bespoke Celebration Cakes</h3>
-            <p>
-              Birthdays, anniversaries, showers, and milestone events with customized flavors,
-              finishes, and serving sizes.
-            </p>
+      <div class="two-card-grid">
+        <article class="menu-panel">
+          <div class="panel-top">
+            <span class="panel-num">01</span>
+            <span class="panel-label">Custom</span>
           </div>
-          <div class="offering-tag">Custom Quote</div>
-        </article>
-
-        <article class="offering-row">
-          <div class="offering-index">02</div>
-          <div class="offering-main">
-            <h3>Bento &amp; Gift Pastry Boxes</h3>
-            <p>
-              Compact cakes, cupcakes, macarons, and sweet assortments packed for gifting or
-              intimate get-togethers.
-            </p>
-          </div>
-          <div class="offering-tag">Small Batch</div>
-        </article>
-
-        <article class="offering-row">
-          <div class="offering-index">03</div>
-          <div class="offering-main">
-            <h3>Party &amp; Event Dessert Spreads</h3>
-            <p>
-              Coordinated dessert selections styled around your event theme so guests have variety
-              and visual impact.
-            </p>
-          </div>
-          <div class="offering-tag">By Date</div>
-        </article>
-      </div>
-    </div>
-  </section>
-
-  <!-- HOW ORDERING WORKS + STUDIO CAPABILITY NOTE -->
-  <section id="process" class="process-section">
-    <div class="container process-grid">
-      <div class="process-steps">
-        <p class="eyebrow">Simple Inquiry Flow</p>
-        <h2>From inspiration photo to confirmed bake</h2>
-
-        <div class="step-item">
-          <span class="step-num">1</span>
-          <div>
-            <h4>Share Date &amp; Vision</h4>
-            <p>Send your celebration date, approximate servings, flavor preference, and reference look.</p>
-          </div>
-        </div>
-
-        <div class="step-item">
-          <span class="step-num">2</span>
-          <div>
-            <h4>Confirm Details</h4>
-            <p>Align on size, design accents, pickup or delivery expectations, and final quote.</p>
-          </div>
-        </div>
-
-        <div class="step-item">
-          <span class="step-num">3</span>
-          <div>
-            <h4>Freshly Crafted</h4>
-            <p>Prepared close to your event date with attention to texture, balance, and finish.</p>
-          </div>
-        </div>
-      </div>
-
-      <aside class="capability-card">
-        <img src="slike/slika1.jpg" alt="Pastry styling preview" />
-        <div class="capability-body">
-          <span class="mini-label">Weblo Studio — Capability Preview</span>
-          <h3>Built to turn Instagram traffic into clear orders</h3>
+          <h3>Celebration &amp; Tiered Cakes</h3>
           <p>
-            Instead of sending followers through long DM back-and-forth alone, a dedicated site
-            organizes styles, sets expectations, and collects key order details in one place.
+            Tailored cakes for birthdays, milestones, and gatherings with personalized styling,
+            flavors, and serving guidance.
           </p>
-          <a
-            href="https://www.instagram.com/bakerinondo/"
-            target="_blank"
-            rel="noopener"
-            class="text-link"
-          >
-            Visit @bakerinondo on Instagram →
-          </a>
-        </div>
-      </aside>
+          <ul class="panel-points">
+            <li>Custom colors &amp; finish</li>
+            <li>Flavor &amp; filling pairings</li>
+            <li>Planned for your event date</li>
+          </ul>
+        </article>
+
+        <article class="menu-panel accent-panel">
+          <div class="panel-top">
+            <span class="panel-num">02</span>
+            <span class="panel-label">Gifting</span>
+          </div>
+          <h3>Bento &amp; Pastry Boxes</h3>
+          <p>
+            Compact cakes, cupcakes, and sweet boxes designed for thoughtful gifting, intimate
+            celebrations, or dessert spreads.
+          </p>
+          <ul class="panel-points">
+            <li>Gift-ready presentation</li>
+            <li>Assorted bite-size treats</li>
+            <li>Easy pickup coordination</li>
+          </ul>
+        </article>
+      </div>
     </div>
   </section>
 
-  <!-- ORDER REQUEST SECTION -->
-  <section id="order-form" class="order-section">
-    <div class="container order-box">
-      <div class="order-intro">
-        <p class="eyebrow">Order &amp; Inquiry Concept</p>
-        <h2>Ready to plan a custom bake?</h2>
-        <p>
-          Test the inquiry form below or use it as a live order intake template once connected to
-          your preferred email or booking workflow.
+  <!-- VISUAL GALLERY + REEL SLOT -->
+  <section id="visual-archive" class="section-block band-cocoa">
+    <div class="wrapper">
+      <div class="section-head-split">
+        <div>
+          <p class="kicker light-kicker">Visual Showcase</p>
+          <h2 class="light-heading">Cakes, boxes &amp; motion preview</h2>
+        </div>
+        <p class="split-note">
+          All image slots pull directly from your <code>assets/</code> folder so you can swap in your
+          own photography and Reels anytime.
         </p>
-        <ul class="order-meta">
-          <li><strong>Handle:</strong> @bakerinondo</li>
-          <li><strong>Brand:</strong> GEEBRIGHT Cake &amp; Pastry</li>
-          <li><strong>Concept By:</strong> Weblo Studio</li>
-        </ul>
       </div>
 
-      <form class="inquiry-form" id="inquiryForm">
-        <div class="two-col">
-          <div class="field">
-            <label for="clientName">Your Name</label>
-            <input type="text" id="clientName" placeholder="Alex Morgan" required />
+      <div class="four-col-gallery">
+        <figure class="gallery-tile">
+          <img src="slike/slika2.jpg" alt="Custom Cake" />
+          <figcaption>Custom Cake</figcaption>
+        </figure>
+        <figure class="gallery-tile">
+          <img src="slike/slika3.jpg" alt="Sweet Box" />
+          <figcaption>Sweet Box</figcaption>
+        </figure>
+        <figure class="gallery-tile">
+          <img src="slike/slika4.jpg" alt="Artisan Detail" />
+          <figcaption>Artisan Detail</figcaption>
+        </figure>
+        <figure class="gallery-tile reel-tile">
+          <video muted loop playsinline controls poster="slike/slika5.jpg">
+            <source src="slike/reel-preview.mp4" type="video/mp4" />
+          </video>
+          <figcaption>Reel Clip</figcaption>
+        </figure>
+      </div>
+
+      <div class="extra-pair">
+        <figure class="wide-tile">
+          <img src="slike/slika6.jpg" alt="Event Assortment" />
+          <figcaption>Event Assortment</figcaption>
+        </figure>
+        <figure class="wide-tile">
+          <img src="slike/slika1.jpg" alt="Presentation Style" />
+          <figcaption>Presentation Style</figcaption>
+        </figure>
+      </div>
+
+      <div class="extra-pair">
+        <figure class="wide-tile">
+          <img src="slike/slika2.jpg" alt="Signature Sweets" />
+          <figcaption>Signature Sweets</figcaption>
+        </figure>
+        <figure class="wide-tile">
+          <img src="slike/slika3.jpg" alt="Celebration Table" />
+          <figcaption>Celebration Table</figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- 3-STEP HORIZONTAL PROCESS -->
+  <section id="order-steps" class="section-block">
+    <div class="wrapper">
+      <div class="section-head-left">
+        <p class="kicker">How Ordering Works</p>
+        <h2>Clear steps from idea to pickup</h2>
+      </div>
+
+      <div class="three-step-row">
+        <div class="step-box">
+          <span>Step 01</span>
+          <h3>Send Your Date &amp; Idea</h3>
+          <p>Share when you need the bake, approximate servings, flavor notes, and visual vibe.</p>
+        </div>
+        <div class="step-box">
+          <span>Step 02</span>
+          <h3>Align on Details</h3>
+          <p>Confirm design touches, box or cake size, and timing so everything is clear upfront.</p>
+        </div>
+        <div class="step-box">
+          <span>Step 03</span>
+          <h3>Freshly Prepared</h3>
+          <p>Crafted fresh for your celebration and ready for a smooth handoff.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ORDER FORM -->
+  <section id="inquiry" class="section-block band-cream">
+    <div class="wrapper form-layout">
+      <div class="form-aside">
+        <p class="kicker">Order Inquiry Concept</p>
+        <h2>Plan a custom cake or sweet box</h2>
+        <p>
+          Use this preview form to test how custom cake inquiries are gathered before connecting a
+          live inbox or booking link.
+        </p>
+        <div class="meta-pills">
+          <span>@bakerinondo</span>
+          <span>GEEBRIGHT Cake &amp; Pastry</span>
+          <span>Weblo Studio</span>
+        </div>
+      </div>
+
+      <form class="order-card-form" id="orderForm">
+        <div class="row-2">
+          <div class="input-group">
+            <label for="fullName">Your Name</label>
+            <input type="text" id="fullName" placeholder="Jordan Taylor" required />
           </div>
-          <div class="field">
-            <label for="clientContact">Instagram or Email</label>
-            <input type="text" id="clientContact" placeholder="@handle or name@domain.com" required />
+          <div class="input-group">
+            <label for="contactInfo">Instagram or Email</label>
+            <input type="text" id="contactInfo" placeholder="@handle or email@example.com" required />
           </div>
         </div>
 
-        <div class="two-col">
-          <div class="field">
-            <label for="bakeType">Selection</label>
-            <select id="bakeType">
-              <option>Bespoke Celebration Cake</option>
-              <option>Bento &amp; Gift Pastry Box</option>
-              <option>Party &amp; Event Dessert Spread</option>
+        <div class="row-2">
+          <div class="input-group">
+            <label for="category">Order Category</label>
+            <select id="category">
+              <option>Celebration &amp; Tiered Cakes</option>
+              <option>Bento &amp; Pastry Boxes</option>
+              <option>Event Dessert Selection</option>
             </select>
           </div>
-          <div class="field">
-            <label for="eventDate">Preferred Date</label>
-            <input type="date" id="eventDate" />
+          <div class="input-group">
+            <label for="targetDate">Event Date</label>
+            <input type="date" id="targetDate" />
           </div>
         </div>
 
-        <div class="field">
-          <label for="notes">Flavors, Servings &amp; Design Notes</label>
+        <div class="input-group">
+          <label for="orderNotes">Flavors, Servings &amp; Design Notes</label>
           <textarea
-            id="notes"
+            id="orderNotes"
             rows="4"
-            placeholder="Share flavor ideas, guest count, color palette, or inspiration..."
+            placeholder="Tell us about flavors, guest count, colors, or inspiration..."
           ></textarea>
         </div>
 
-        <button type="submit" class="btn-solid full-btn">Submit Preview Request</button>
-        <p class="inquiry-feedback" id="inquiryFeedback" aria-live="polite"></p>
+        <button type="submit" class="btn-amber full-width-btn">Send Preview Request</button>
+        <p class="status-msg" id="statusMsg" aria-live="polite"></p>
       </form>
     </div>
   </section>
 
   <!-- FOOTER -->
-  <footer class="site-footer">
-    <div class="container footer-row">
-      <p><strong>GEEBRIGHT Cake &amp; Pastry</strong> — Concept Preview</p>
-      <p>Showcasing web design &amp; visual presentation capabilities by <strong>Weblo Studio</strong>.</p>
+  <footer class="footer-bar">
+    <div class="wrapper footer-bar-inner">
+      <p><strong>GEEBRIGHT Cake &amp; Pastry</strong> — Design Concept</p>
+      <p>Capabilities showcase crafted by <strong>Weblo Studio</strong>.</p>
     </div>
   </footer>
 

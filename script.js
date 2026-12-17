@@ -1,22 +1,22 @@
-const menuToggle = document.getElementById("menuToggle");
-const mainNav = document.getElementById("mainNav");
+const burgerBtn = document.getElementById("burgerBtn");
+const navMenu = document.getElementById("navMenu");
 
-menuToggle.addEventListener("click", () => {
-  mainNav.classList.toggle("open");
+burgerBtn.addEventListener("click", () => {
+  navMenu.classList.toggle("open");
 });
 
-mainNav.querySelectorAll("a").forEach((item) => {
-  item.addEventListener("click", () => {
-    mainNav.classList.remove("open");
+navMenu.querySelectorAll("a").forEach((link) => {
+  link.addEventListener("click", () => {
+    navMenu.classList.remove("open");
   });
 });
 
-const inquiryForm = document.getElementById("inquiryForm");
-const inquiryFeedback = document.getElementById("inquiryFeedback");
+const orderForm = document.getElementById("orderForm");
+const statusMsg = document.getElementById("statusMsg");
 
-inquiryForm.addEventListener("submit", (event) => {
-  event.preventDefault();
-  inquiryFeedback.textContent =
-    "Preview submitted — in a live build, this inquiry can be routed directly to email or order notes.";
-  inquiryForm.reset();
+orderForm.addEventListener("submit", (e) => {
+  e.preventDefault();
+  statusMsg.textContent =
+    "Preview request noted — in a live build, this form can send inquiries directly to email or booking notes.";
+  orderForm.reset();
 });
